@@ -20,4 +20,4 @@ In https://github.com/natasam/DemoProgressViewsLibApp you have example with all 
 
 More about basic implementation you can read [here](https://github.com/echonest/pyechonest/blob/master/README.md).
 ### Library
-Library is available here: https://github.com/natasam/android-progressviewslib
+Library is available [here](https://github.com/natasam/android-progressviewslib).
