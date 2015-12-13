@@ -18,6 +18,6 @@ All Progress views can be easy customized by your needs, through a wide range of
 ## Implementation
 In https://github.com/natasam/DemoProgressViewsLibApp you have example with all four views in role of ProgressBar and how to customize them. 
 
-More about basic implementation you can read [here](https://github.com/echonest/pyechonest/blob/master/README.md).
+###More about basic implementation you can read [here](https://github.com/echonest/pyechonest/blob/master/README.md).
 ### Library
 Library is available [here](https://github.com/natasam/android-progressviewslib).
